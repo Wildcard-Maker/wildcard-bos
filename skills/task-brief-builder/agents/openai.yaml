@@ -1,0 +1,5 @@
+interface:
+  display_name: "执行任务书"
+  short_description: "把讨论与项目材料编译为可对齐、可交接、可验收的执行任务书"
+  default_prompt: "Use $task-brief-builder to turn our confirmed discussion and project context into an executable task brief."
+

@@ -1,0 +1,4 @@
+interface:
+  display_name: "讨论综述"
+  short_description: "系统回顾多轮讨论，提炼结论、完成状态并核验关联成果"
+  default_prompt: "Use $synthesize-discussions to organize the visible discussion into topics, viewpoint changes, current conclusions, verified artifacts, and unresolved questions."

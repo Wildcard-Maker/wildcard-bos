@@ -45,6 +45,8 @@ PowerShell：
 
 > 路径全部相对工作区根 `<WS>`。子目录名要改的话，同步改 `WIKI-SCHEMA.md` 与工具参数（如 `ingest-check.py --root`），保持规则—脚本—结构一致。
 
+> **`INBOX/` 下三个目录是什么**：`_RECEIVED/`（已收待处理）、`_ARCHIVED/`（已处理暂存）、`_TRASH/`（废弃）是收件箱的三层缓存，配 `_INBOX-LOG.md` 流水账，详见 `rules/OPERATIONS.md` §8。空着是常态——INBOX 是缓存性质，资料处理完就清走；有文件进来时由 information-intake 技能在三层间流转。
+
 ### 步骤 2：放置规则与 schema 模板
 
 1. 把仓库里的 `RULES/` 模板（卡片与网络规则、作业细则模板）复制到 `<WS>/RULES/`。

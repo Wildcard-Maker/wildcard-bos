@@ -35,7 +35,7 @@
 │       ├── aliases.json        #   别名映射投影（重建时自动补全）
 │       └── _concept-candidates.md  # 概念卡候选清单（--scan 生成）
 ├── INBOX/                      # 资料投递入口（缓存性质，处理完清走）
-│   ├── _RECEIVED/  _ARCHIVED/  _TRASH/  _INBOX-LOG.md
+│   └── 待确认/                  # Agent 管理的异常暂存区
 ├── OUTPUT/                     # 任务成果（YYYYMMDD-任务名/；不放知识）
 ├── RULES/                      # 专题规则 + 评审规则
 ├── COORDINATION/

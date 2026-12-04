@@ -5,7 +5,7 @@
 | 规则 | 内容 |
 |---|---|
 | [GOVERNANCE.md](GOVERNANCE.md) | 规则分层治理机制：宪法/专题规则/执行技能三层、版本演进、变更申报、技能资产同步 |
-| [OPERATIONS.md](OPERATIONS.md) | 核心规则公开版：RAW/Wiki 分层、默会知识、OUTPUT 生命周期与边界、任务状态、技能、Playbook、工具、INBOX 三层缓存与入库流水线、作业精度与分工、三条硬约束 |
+| [OPERATIONS.md](OPERATIONS.md) | 核心规则公开版：RAW/Wiki 分层、默会知识、OUTPUT 生命周期与边界、任务状态、技能、Playbook、工具、INBOX 投递与入库流水线、作业精度与分工、三条硬约束 |
 | [MULTI-AGENT.md](MULTI-AGENT.md) | 多 agent 协作规则：多客户端分工与 author_tag、身份入口机制、回执机制、共享工作区并行纪律、跨端交接 |
 | [DISCIPLINE.md](DISCIPLINE.md) | 表达与协作纪律：10 条红线（含元规则）、加载与维护 |
 | [CONSULTATIVE-DISCUSSION.md](CONSULTATIVE-DISCUSSION.md) | 参谋式讨论协议：三路线输出结构、出局线、军师推荐义务 |

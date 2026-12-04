@@ -167,7 +167,7 @@ MIT License。规则文档、技能包、工具脚本同此授权。
 | [rules/WIKI-SCHEMA.md](rules/WIKI-SCHEMA.md) | Wiki 结构规范：目录骨架、五类卡片 frontmatter、入库流水线、门禁三卡、段级锚点 |
 | [rules/CARD-NETWORK.md](rules/CARD-NETWORK.md) | 卡片与网络规则：两层关系谓词全表、骨干网络、事件触发表、frontmatter 纪律 |
 | [rules/GOVERNANCE.md](rules/GOVERNANCE.md) | 规则分层治理机制：宪法/专题规则/执行技能三层、版本演进、变更申报、技能资产同步 |
-| [rules/OPERATIONS.md](rules/OPERATIONS.md) | 核心规则（作业流程）：RAW/Wiki 分层、OUTPUT 生命周期与边界、任务状态、INBOX 三层缓存与入库流水线、三条硬约束 |
+| [rules/OPERATIONS.md](rules/OPERATIONS.md) | 核心规则（作业流程）：RAW/Wiki 分层、OUTPUT 生命周期与边界、任务状态、INBOX 投递与入库流水线、三条硬约束 |
 | [rules/MULTI-AGENT.md](rules/MULTI-AGENT.md) | 多 agent 协作规则：分工与 author_tag、身份入口、回执机制、并行纪律、跨端交接 |
 | [rules/DISCIPLINE.md](rules/DISCIPLINE.md) | 表达与协作纪律：10 条红线（含元规则） |
 | [rules/CONSULTATIVE-DISCUSSION.md](rules/CONSULTATIVE-DISCUSSION.md) | 参谋式讨论协议：三路线输出、出局线、军师推荐义务 |

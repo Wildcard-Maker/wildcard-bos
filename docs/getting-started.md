@@ -29,7 +29,7 @@ cd wildcard-bos
 
 ```bash
 mkdir -p RAW/01-项目 RAW/02-专题与资源 RAW/03-笔记与日记 RAW/04-暂存资料 \
-         MY-WIKI/wiki INBOX/_RECEIVED INBOX/_ARCHIVED INBOX/_TRASH \
+         MY-WIKI/wiki INBOX/待确认 \
          OUTPUT COORDINATION/情景 COORDINATION/配置 COORDINATION/运行记录 \
          RULES skills playbooks tools
 ```
@@ -38,14 +38,14 @@ PowerShell：
 
 ```powershell
 'RAW/01-项目','RAW/02-专题与资源','RAW/03-笔记与日记','RAW/04-暂存资料',
-'MY-WIKI/wiki','INBOX/_RECEIVED','INBOX/_ARCHIVED','INBOX/_TRASH',
+'MY-WIKI/wiki','INBOX/待确认',
 'OUTPUT','COORDINATION/情景','COORDINATION/配置','COORDINATION/运行记录',
 'RULES','skills','playbooks','tools' | ForEach-Object { New-Item -ItemType Directory -Force -Path $_ }
 ```
 
 > 路径全部相对工作区根 `<WS>`。子目录名要改的话，同步改 `WIKI-SCHEMA.md` 与工具参数（如 `ingest-check.py --root`），保持规则—脚本—结构一致。
 
-> **`INBOX/` 下三个目录是什么**：`_RECEIVED/`（已收待处理）、`_ARCHIVED/`（已处理暂存）、`_TRASH/`（废弃）是收件箱的三层缓存，配 `_INBOX-LOG.md` 流水账，详见 `rules/OPERATIONS.md` §8。空着是常态——INBOX 是缓存性质，资料处理完就清走；有文件进来时由 information-intake 技能在三层间流转。
+> **`INBOX/` 怎么用**：资料直接丢进 `INBOX/` 根目录（不用分类改名建子目录），说「处理收件箱」即触发入库；INBOX 根目录本身就是缓存，资料处理完、正式副本校验通过后就清走，所以平时是空的。唯一子目录 `待确认/` 是 Agent 管理的异常暂存区（可读但缺关键信息的资料暂存于此，附问题说明），详见 `rules/OPERATIONS.md` §8。
 
 ### 步骤 2：放置规则与 schema 模板
 

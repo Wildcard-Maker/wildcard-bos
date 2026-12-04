@@ -86,9 +86,9 @@ updated: 2026-12-03
 - 任务收尾巡检：`tools/feishu-review-hub/workspace_hygiene.py --task <任务目录> --archive`，核对工作区根、OUTPUT 顶层、任务夹三处散落与待恢复回执，把任务夹机器记录归位 `COORDINATION/运行记录/`。
 - 工作区根目录只放 README 定义的系统目录与入口文件，不建 `reports/`、`tmp/` 等；深度研究产物从任务开始就放 `OUTPUT/<任务>/research/` 或任务内临时子目录，收尾清理。
 
-## 8. INBOX 三层缓存与入库流水线
+## 8. INBOX 投递与入库流水线
 
-`INBOX/` 是笔记、资料、随手记、闪念的人机交接入口，直接放入，不用分类改名建子目录。其下三层缓存：`_RECEIVED/`（已收待处理）、`_ARCHIVED/`（已处理暂存）、`_TRASH/`（废弃），配 `_INBOX-LOG.md` 流水。
+`INBOX/` 是笔记、资料、随手记、闪念的人机交接入口，直接放入根目录，不用分类改名建子目录。**INBOX 根目录本身就是缓存**：投递件原地暂存，触发处理后由 information-intake 识别、命名、转存、入库，正式副本哈希校验通过后清理移出。唯一子目录是 `待确认/`（Agent 管理的异常暂存区：可读但缺关键信息的资料放这里附问题说明，避免与新到资料混淆）。
 
 **入库流水线**：识别（information-intake）→ 命名、去重、哈希校验 → RAW 字节转存（原件不可变）→ convert / transcript-processing 预处理 → Wiki 建卡（先防重、entity 对账）→ 收尾联想与核心回填 → 重建索引投影 → log 回执行五项 → 收尾门禁三卡 → 清理缓存 + 对话框回执。
 
